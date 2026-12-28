@@ -1,0 +1,9 @@
+{
+ "torntee":        {"body": [-10, -3, 3], "head": [6, -4],  "arm_r": [72, 6],  "arm_l": [56, -12], "fore": [16, 12], "leg": 28},
+ "overalls":       {"body": [-7, -3, 3],  "head": [5, -7],  "arm_r": [58, 12], "arm_l": [70, -8],  "fore": [18, 8],  "leg": 26},
+ "undershirt":     {"body": [-8, -3, 4],  "head": [4, -6],  "arm_r": [66, 14], "arm_l": [52, -14], "fore": [16, 22], "leg": 27},
+ "checkedshirt":   {"body": [-11, 5, -5], "head": [8, 9],   "arm_r": [48, 10], "arm_l": [68, -10], "fore": [18, 8],  "leg": 28},
+ "bigshirt":       {"body": [-8, -3, 3],  "head": [6, -7],  "arm_r": [78, 6],  "arm_l": [64, -8],  "fore": [6, 6],   "leg": 20, "baby": true},
+ "rolledoveralls": {"body": [-10, 3, -3], "head": [8, 6],   "arm_r": [84, 14], "arm_l": [84, -4],  "fore": [8, 8],   "leg": 28, "baby": true},
+ "outgrown":       {"body": [-9, 3, 2],   "head": [8, -6],  "arm_r": [70, 10], "arm_l": [84, -6],  "fore": [8, 8],   "leg": 28, "baby": true}
+}
