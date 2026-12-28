@@ -1,0 +1,4 @@
+# Where Java players download how the zombies look (oddzombies-java.zip). Empty: they see plain zombies.
+# This is the file from the same release as the plugin. If you host your own, it must be exactly the one the plugin was built with. "local" only works for someone playing on the same computer as the server.
+# After changing it, type: zombies pack
+java-pack-url: "https://github.com/nufegiyq/odd-zombies/releases/download/v0.5.0-beta/oddzombies-java.zip"

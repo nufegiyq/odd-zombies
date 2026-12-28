@@ -1,0 +1,30 @@
+name: OddZombies
+version: 0.5.0
+main: odd.OddPlugin
+api-version: '26.3'
+softdepend: [Geyser-Spigot]
+description: Seven ordinary zombies and four odd ones, for Java and Bedrock players
+commands:
+  zombies:
+    description: Bring the ordinary zombies, big and small
+    usage: /zombies [come NAME | crowd 1-30 NAME | show | stay | walk | remove | pack]
+    permission: oddzombies.admin
+  halfgone:
+    description: Bring Half Gone
+    usage: /halfgone [come | crowd 1-30 | stage 0-3 | stay | walk | remove]
+    permission: oddzombies.admin
+  headinhand:
+    description: Bring Head in Hand
+    usage: /headinhand [come | crowd 1-30 | stay | walk | remove]
+    permission: oddzombies.admin
+  sleeper:
+    description: Bury the Sleeper in front of you
+    usage: /sleeper [come | crowd 1-30 | stay | walk | remove]
+    permission: oddzombies.admin
+  rooted:
+    description: Bring the Rooted
+    usage: /rooted [come | crowd 1-30 | stay | walk | remove]
+    permission: oddzombies.admin
+permissions:
+  oddzombies.admin:
+    default: op
